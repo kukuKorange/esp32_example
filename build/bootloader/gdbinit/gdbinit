@@ -1,0 +1,2 @@
+source C:/embeded/esp/proj/hello_world/build/bootloader/gdbinit/symbols
+source C:/embeded/esp/proj/hello_world/build/bootloader/gdbinit/connect
